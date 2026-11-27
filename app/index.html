@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="34 real Black Friday 2026 deals, checked 27 Nov 2026 at their stores. Search, filter and compare — every price verified.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">BLACK FRIDAY 2026 · LIVE DEALS · CHECKED TODAY</p>
+    <h1>DealHound <span>finds the real bargains.</span></h1>
+    <p class="sub">34 Black Friday and Cyber Monday deals, each price read at its store
+      on 27 November 2026 — with an honest verdict on whether it is really a deal.</p>
+    <div class="stats">
+      <div class="stat"><strong id="stat-deals">34</strong><span>deals checked</span></div>
+      <div class="stat"><strong id="stat-stores">5</strong><span>stores</span></div>
+      <div class="stat"><strong id="stat-max">−67%</strong><span>deepest cut</span></div>
+      <div class="stat"><strong id="stat-saved">$6,824</strong><span>total savings</span></div>
+      <div class="stat"><strong id="stat-lows">7</strong><span>all-time lows</span></div>
+    </div>
+    <p class="checked" id="checked-line">All 34 prices checked 27 Nov 2026, 18:30 WIB</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Search and filter deals">
+    <input id="q" type="search" placeholder="Search a product, store or category…" aria-label="Search deals">
+    <label>Category
+      <select id="cat" aria-label="Filter by category"></select>
+    </label>
+    <label>Store
+      <select id="store" aria-label="Filter by store"></select>
+    </label>
+    <label>Min. discount
+      <select id="minpct" aria-label="Minimum discount">
+        <option value="0">Any</option>
+        <option value="20">20% off +</option>
+        <option value="30">30% off +</option>
+        <option value="40">40% off +</option>
+        <option value="50">50% off +</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort" aria-label="Sort deals">
+        <option value="discount">Biggest discount</option>
+        <option value="saved">Most dollars saved</option>
+        <option value="price">Lowest price</option>
+        <option value="newlow">All-time lows first</option>
+      </select>
+    </label>
+    <button id="clear" type="button">Clear</button>
+  </section>
+  <p class="status"><span id="count">34 of 34 deals</span> · <span id="active-filters">Showing all deals, sorted by biggest discount</span></p>
+
+  <section id="grid" class="grid" aria-live="polite"></section>
+
+  <section id="compare" class="compare">
+    <h2>Same product, two stores — who is actually cheaper?</h2>
+    <p class="compare-sub">Three products sold at two stores each. Prices read the same day,
+      so the gap is real, not a stale list price.</p>
+    <div id="compare-rows"></div>
+  </section>
+
+  <section class="method">
+    <h2>How every price was checked</h2>
+    <ul>
+      <li><strong>Read at the store.</strong> Prices come from retailer Black Friday
+        releases (Best Buy, Costco, Nintendo), retailer deal pages, and named deal
+        trackers (9to5Toys, TechSpot, WIRED, TradingView/Benzinga, Redmond Pie,
+        beebulletin) that name the store. Each card names its source.</li>
+      <li><strong>Verdicts are honest.</strong> NEW LOW means a tracker calls it an
+        all-time low. STRONG means 40% off or more. GOOD means 20–39% off.
+        ROUTINE means under 20% — the Switch 2 bundle is only $50 off, and we say so.</li>
+      <li><strong>Discounts add up.</strong> Every percentage is computed from the two
+        prices on the card. No invented products, stores, prices or links.</li>
+      <li><strong>Prices change.</strong> All prices were read 27 Nov 2026, 18:30 WIB.
+        Check the store before you pay — the “View at” link opens that store.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>DealHound — an original deal finder built for Black Friday 2026. Not affiliated
+    with any store named here. Prices in US dollars.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
